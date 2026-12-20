@@ -19,7 +19,7 @@ abstract: >-
   memory, topology and asynchronous local learning), six integrated source reports, the
   post-log CT-Loop survival-world report and ledger, the fast-weight memory report, and the
   Loop-LM L-series, with 23 referenced figures. The archive retains retractions, corrections
-  and bug ledgers; the main log spans 13,124 lines and about 3,500 table rows. It is not
+  and bug ledgers; the main log spans 13,124 lines and about 3,000 table rows. It is not
   peer-reviewed and many headline claims were withdrawn or reversed by the authors' own
   later controls. No code, checkpoints, datasets or raw logs are included. The final
   scratchpad internal-CoT stage is at https://github.com/qingyiqiuci/internal-cot-loops.

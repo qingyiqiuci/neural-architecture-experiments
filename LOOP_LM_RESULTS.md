@@ -235,7 +235,7 @@ R=1/2/3/4/6/8 全部 acc=1.000；R=3/6 的 x0/prev/depth 注入也全 1.000（kv
 ## 10. 复现
 
 ```powershell
-cd ./survive
+cd <working-dir>
 python run_l_series.py --specs specs_l0.txt              # L0（R 扫描）
 python run_l_series.py --specs specs_l1.txt              # L1 x0
 python run_l_series.py --specs specs_l0_seeds.txt        # 种子
