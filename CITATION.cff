@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these notes, please cite this repository. AI-generated, unreviewed research archive; many numbers are superseded or retracted."
+title: "Neural Architecture Experiments on One RTX 5080: An AI-Written, Retraction-Aware Research Log (2026)"
+type: report
+authors:
+  - family-names: "qingyiqiuci"
+    alias: "qingyiqiuci"
+    website: "https://github.com/qingyiqiuci"
+date-released: "2026-12-20"
+version: "1.0.0"
+repository-code: "https://github.com/qingyiqiuci/neural-architecture-experiments"
+url: "https://github.com/qingyiqiuci/neural-architecture-experiments"
+abstract: >-
+  An AI-written, documentation-only archive of pre-CoT neural architecture and learning
+  experiments run on one RTX 5080 (September-December 2026): an 88-chapter Chinese technical
+  log (FFN and activation benchmarks, modular/sparse wiring, cross-layer and switchable
+  connections, MoE, multi-token prediction, Pavlovian/spiking/continuous-time models,
+  bio-inspired plasticity, continual learning, program search and grammar priors, oscillator
+  memory, topology and asynchronous local learning), six integrated source reports, the
+  post-log CT-Loop survival-world report and ledger, the fast-weight memory report, and the
+  Loop-LM L-series, with 23 referenced figures. The archive retains retractions, corrections
+  and bug ledgers; the main log spans 13,124 lines and about 3,500 table rows. It is not
+  peer-reviewed and many headline claims were withdrawn or reversed by the authors' own
+  later controls. No code, checkpoints, datasets or raw logs are included. The final
+  scratchpad internal-CoT stage is at https://github.com/qingyiqiuci/internal-cot-loops.
+keywords:
+  - neural architecture experiments
+  - bio-inspired learning
+  - program search
+  - looped transformers
+  - continuous-time networks
+  - asynchronous networks
+  - negative results
+  - retraction-aware research log
+  - AI-generated research
+license: "CC-BY-4.0"
